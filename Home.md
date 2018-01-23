@@ -51,7 +51,7 @@ Test string: banana
 ## 4.1	Phase 0
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
-| i            | 0               |  |
+| i            | 0               | |
 | _root        | 0, 0            | Initialized. |
 | _f           | 0, int.MaxValue | Initialized. Assigned as ChildNode to _root. |
 | _oldj        | 0               | |
@@ -65,7 +65,7 @@ Test string: banana
 ## 4.2	Phase 1
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
-| i            | 1               |  |
+| i            | 1               | |
 | loop j       | 0..1            | 1 iterations. |
 | _oldj        | 1               | |
 | _e           | 1               | |
@@ -76,4 +76,91 @@ Test string: banana
 -a*
 
 #### 4.2.1.2	Phase 1, extension 1, iteration 2 diagram
+## 4.3	Phase 2
+| Variable     | Value           | Comments     |
+| :----------- | :-------------- | :----------- |
+| i            | 2               | |
+| loop j       | 1..2            | 2 iterations. |
+| _oldj        | 2               | |
+| _e           | 2               | |
+
+### 4.3.1	Phase 2, extension 2, iteration 2
+#### 4.3.1.1	Phase 2, extension 2, iteration 2 output
+[R]-ban*
+-an*
+-n*
+#### 4.3.1.2	Phase 2, extension 2, iteration 2 diagram
+## 4.4	Phase 3
+| Variable     | Value           | Comments     |
+| :----------- | :-------------- | :----------- |
+| i            | 3               | |
+| loop j       | 2..3            | 2 iterations. Break. |
+| _oldj        | 3               | |
+| _e           | 3               | |
+
+### 4.4.1	Phase 3, extension 2, iteration 2
+#### 4.4.1.1	Phase 3, extension 2, iteration 2 output
+[R]-bana*
+-ana*
+-na*
+#### 4.4.1.2	Phase 3, extension 2, iteration 2 diagram
+## 4.5	Phase 4
+| Variable     | Value           | Comments     |
+| :----------- | :-------------- | :----------- |
+| i            | 4               | |
+| loop j       | 3..4            | 1 iterations. Break. |
+| _oldj        | 3               | |
+| _e           | 4               | |
+
+### 4.5.1	Phase 4, extension 3, iteration 1
+##### 4.5.1.1	Phase 4, extension 3, iteration 1 output
+[R]-banan*
+-anan*
+-nan*
+#### 4.5.1.2	Phase 4, extension 3, iteration 1 diagram
+## 4.6	Phase 5
+| Variable     | Value           | Comments     |
+| :----------- | :-------------- | :----------- |
+| i            | 5               | |
+| loop j       | 3..5            | 1 iterations. Break. |
+| _oldj        | 3               | |
+| _e           | 5               | |
+
+### 4.6.1	Phase 5, extension 3, iteration 1
+#### 4.6.1.1	Phase 5, extension 3, iteration 1 output
+[R]-banana*
+-anana*
+-nana*
+#### 4.6.1.2	Phase 5, extension 3, iteration 1 diagram
+## 4.7	Phase 6
+| Variable     | Value           | Comments     |
+| :----------- | :-------------- | :----------- |
+| i            | 6               | |
+| loop j       | 3..6            | 4 iterations. |
+| _oldj        | 6               | |
+| _e           | 6               | |
+
+### 4.7.1	Phase 6, extension 3, iteration 1
+### 4.7.2	Phase 6, extension 4, iteration 2
+### 4.7.3	Phase 6, extension 5, iteration 3
+### 4.7.4	Phase 6, extension 6, iteration 4
+#### 4.7.4.1	Phase 6, extension 6, iteration 4 output
+[R]-banana$
+-a-na-na$
+-$
+-$
+-na-na$
+-$
+-$
+#### 4.7.4.2	Phase 6, extension 6, iteration 4 diagram
+## 4.8	Final, post set_e
+### 4.8.1	Final, post set_e output
+[R]-banana$
+-a-na-na$
+-$
+-$
+-na-na$
+-$
+-$
+### 4.8.2	Final, post set_e diagram
 
