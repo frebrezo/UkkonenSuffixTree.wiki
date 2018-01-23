@@ -99,9 +99,189 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
     <td><strong>Description</strong></td>
   </tr>
   <tr>
+    <td>MAX_LIST_CHILDREN</td>
+    <td>int</td>
+    <td>6</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>LEN_MASK</td>
+    <td>int</td>
+    <td>0x7FFFFFFF</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>KIND_MASK</td>
+    <td>int</td>
+    <td>0x80000000</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>BAR_VALUE</td>
+    <td>int</td>
+    <td>61708863</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>BAR_SPACE</td>
+    <td>int</td>
+    <td>536870912 (0x20000000)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>DerivedValue</td>
+    <td>string</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Start</td>
+    <td>int</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Length</td>
+    <td>int</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SuffixLinkNode</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>NextNode</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>ChildNode</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>ChildNodeTable</td>
+    <td>IDictionary&lt;char, LinkedList&lt;SuffixTreeNode&gt;&gt;</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PARENT_HASH</td>
+    <td>bool</td>
+    <td>PARENT_HASH(SuffixTreeNode p)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PARENT_LIST</td>
+    <td>bool</td>
+    <td>PARENT_LIST(SuffixTreeNode p)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>GetEnd</td>
+    <td>int</td>
+    <td>GetEnd(int max)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>FindChild</td>
+    <td>char</td>
+    <td>FindChild(char c)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>GetNumChildren</td>
+    <td>int</td>
+    <td>GetNumChildren()</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>GetChildren</td>
+    <td>IEnumerable&lt;SuffixTreeNode&gt;</td>
+    <td>GetChildren()</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AddChildToChildNodeTable</td>
+    <td>void</td>
+    <td>AddChildToChildNodeTable(SuffixTreeNode node)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AppendSiblingNode</td>
+    <td>void</td>
+    <td>AppendSiblingNode(SuffixTreeNode node)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AddChildNode</td>
+    <td>void</td>
+    <td>AddChildNode(SuffixTreeNode node)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SplitNode</td>
+    <td>SuffixTreeNode</td>
+    <td>SplitNode(int loc)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PrintBars</td>
+    <td>void</td>
+    <td>PrintBars(int[] bars, bool skip_last)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PrintBarLine</td>
+    <td>void</td>
+    <td>PrintBarLine(int[] bars)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SetLastBar</td>
+    <td>void</td>
+    <td>SetLastBar(int[] bars, int mode)</td>
+    <td></td>
+  </tr>
+  <tr>
     <td></td>
     <td></td>
     <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>GenerateLabel</td>
+    <td>string</td>
+    <td>GenerateLabel(SuffixTreeNode v, int e)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PrintLabel</td>
+    <td>void</td>
+    <td>PrintLabel(SuffixTreeNode v, int e)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PrintNode</td>
+    <td>void</td>
+    <td>PrintNode(IEnumerable<SuffixTreeNode> iter, int[] bars, int e)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AddBar</td>
+    <td>int[]</td>
+    <td>AddBar(int[] bars, int bar)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PrintTree</td>
+    <td>void</td>
+    <td>PrintTree(int e)</td>
     <td></td>
   </tr>
 </table>
