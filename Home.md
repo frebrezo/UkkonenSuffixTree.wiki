@@ -7,6 +7,7 @@ This implementation of the Ukkonen suffix tree is a direct port of the schmidda 
 Test string: banana
 
 ## 2.1	Conceptual
+![](figures/schmidda-ukkonen-suffixtree-figure1.png)
 ## 2.2	Implementation
 The schimidda implementation of the Ukkonen suffix tree constructs the tree in the style of a general tree with left child/right sibling.
 
