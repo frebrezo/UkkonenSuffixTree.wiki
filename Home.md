@@ -51,23 +51,23 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
 ## 3.2	Node<T>
 <table>
   <tr>
-    <td>Class name</td>
+    <td><strong>Class name</strong></td>
     <td>Node&lt;T&gt;</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>Parent class name</td>
+    <td><strong>Parent class name</strong></td>
     <td></td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="4">Methods</td>
+    <td colspan="4"><strong>Methods</strong></td>
   </tr>
   <tr>
-    <td>Name</td>
-    <td>Return type</td>
-    <td>Signature</td>
-    <td>Description</td>
+    <td><strong>Name</strong></td>
+    <td><strong>Return type</strong></td>
+    <td><strong>Signature</strong></td>
+    <td><strong>Description</strong></td>
   </tr>
   <tr>
     <td>Value</td>
@@ -80,23 +80,23 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
 ## 3.3	SuffixTreeNode
 <table>
   <tr>
-    <td>Class name</td>
+    <td><strong>Class name</strong></td>
     <td>SuffixTreeNode</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>Parent class name</td>
+    <td><strong>Parent class name</strong></td>
     <td>Node&lt;string&gt;</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="4">Methods</td>
+    <td colspan="4"><strong>Methods</strong></td>
   </tr>
   <tr>
-    <td>Name</td>
-    <td>Return type</td>
-    <td>Signature</td>
-    <td>Description</td>
+    <td><strong>Name</strong></td>
+    <td><strong>Return type</strong></td>
+    <td><strong>Signature</strong></td>
+    <td><strong>Description</strong></td>
   </tr>
   <tr>
     <td></td>
@@ -109,23 +109,23 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
 ## 3.4	SuffixTree
 <table>
   <tr>
-    <td>Class name</td>
+    <td><strong>Class name</strong></td>
     <td>SuffixTree</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>Parent class name</td>
+    <td><strong>Parent class name</strong></td>
     <td>Node&lt;string&gt;</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="4">Methods</td>
+    <td colspan="4"><strong>Methods</strong></td>
   </tr>
   <tr>
-    <td>Name</td>
-    <td>Return type</td>
-    <td>Signature</td>
-    <td>Description</td>
+    <td><strong>Name</strong></td>
+    <td><strong>Return type</strong></td>
+    <td><strong>Signature</strong></td>
+    <td><strong>Description</strong></td>
   </tr>
   <tr>
     <td>RootNode</td>
@@ -144,23 +144,23 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
 ## 3.5	SuffixTreeNodePosition
 <table>
   <tr>
-    <td>Class name</td>
+    <td><strong>Class name</strong></td>
     <td>SuffixTreeNodePosition</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>Parent class name</td>
+    <td><strong>Parent class name</strong></td>
     <td></td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="4">Methods</td>
+    <td colspan="4"><strong>Methods</strong></td>
   </tr>
   <tr>
-    <td>Name</td>
-    <td>Return type</td>
-    <td>Signature</td>
-    <td>Description</td>
+    <td><strong>Name</strong></td>
+    <td><strong>Return type</strong></td>
+    <td><strong>Signature</strong></td>
+    <td><strong>Description</strong></td>
   </tr>
   <tr>
     <td>RootNode</td>
@@ -185,23 +185,23 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
 ## 3.6	SuffixTreePath
 <table>
   <tr>
-    <td>Class name</td>
+    <td><strong>Class name</strong></td>
     <td>SuffixTreePath</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>Parent class name</td>
+    <td><strong>Parent class name</strong></td>
     <td></td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="4">Methods</td>
+    <td colspan="4"><strong>Methods</strong></td>
   </tr>
   <tr>
-    <td>Name</td>
-    <td>Return type</td>
-    <td>Signature</td>
-    <td>Description</td>
+    <td><strong>Name</strong></td>
+    <td><strong>Return type</strong></td>
+    <td><strong>Signature</strong></td>
+    <td><strong>Description</strong></td>
   </tr>
   <tr>
     <td>Start</td>
@@ -226,23 +226,23 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
 ## 3.7	SuffixTreeBuilder
 <table>
   <tr>
-    <td>Class name</td>
+    <td><strong>Class name</strong></td>
     <td>SuffixTreeBuilder</td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td>Parent class name</td>
+    <td><strong>Parent class name</strong></td>
     <td></td>
     <td colspan="2"></td>
   </tr>
   <tr>
-    <td colspan="4">Methods</td>
+    <td colspan="4"><strong>Methods</strong></td>
   </tr>
   <tr>
-    <td>Name</td>
-    <td>Return type</td>
-    <td>Signature</td>
-    <td>Description</td>
+    <td><strong>Name</strong></td>
+    <td><strong>Return type</strong></td>
+    <td><strong>Signature</strong></td>
+    <td><strong>Description</strong></td>
   </tr>
   <tr>
     <td></td>
