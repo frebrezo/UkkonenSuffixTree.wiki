@@ -425,9 +425,93 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
     <td><strong>Description</strong></td>
   </tr>
   <tr>
+    <td>_root</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td>Root node of the suffix tree. Identified by SuffixTreeNode.Start = 0 and SuffixTreeNode.Length = 0.</td>
+  </tr>
+  <tr>
+    <td>_f</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td>First node of the suffix tree. Represents the entire string of the suffix tree was built. Initialized to SuffixTreeNode.Start = 0 and SuffixTreeNode.Length = int.MaxValue.</td>
+  </tr>
+  <tr>
+    <td>_current</td>
+    <td>SuffixTreeNode</td>
     <td></td>
     <td></td>
+  </tr>
+  <tr>
+    <td>_last</td>
+    <td>SuffixTreeNodePosition</td>
     <td></td>
+    <td>Initialized to SuffixTreeNode.Start = 0 and SuffixTreeNode.Length = int.MaxValue.</td>
+  </tr>
+  <tr>
+    <td>_oldBeta</td>
+    <td>SuffixTreeNodePosition</td>
+    <td></td>
+    <td>Initialized to SuffixTreeNode.Start = 0 and SuffixTreeNode.Length = int.MaxValue.</td>
+  </tr>
+  <tr>
+    <td>_oldj</td>
+    <td>int</td>
+    <td></td>
+    <td>Last value of j in the previous extension. _oldj = i, if j &gt; i (current position in string being parsed). Otherwise j.</td>
+  </tr>
+  <tr>
+    <td>_e</td>
+    <td>int</td>
+    <td></td>
+    <td>Global position of string being parsed.</td>
+  </tr>
+  <tr>
+    <td>WalkDown</td>
+    <td>SuffixTreeNodePosition</td>
+    <td>WalkDown(SuffixTreeNode v, SuffixTreeNode p)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>FindBeta</td>
+    <td>SuffixTreeNodePosition</td>
+    <td>FindBeta(string str, int j, int i)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>UpdateCurrentSuffixLinkNode</td>
+    <td>void</td>
+    <td>UpdateCurrentSuffixLinkNode(SuffixTreeNode v)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>UpdateOldBeta</td>
+    <td>void</td>
+    <td>UpdateOldBeta(SuffixTreeNodePosition p, int i)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Extension</td>
+    <td>bool</td>
+    <td>Extension(string str, int i)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Phase</td>
+    <td>void</td>
+    <td>Phase(string str, int i)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>SetE</td>
+    <td>void</td>
+    <td>SetE(SuffixTreeNode v)</td>
+    <td>Walks tree starting at v. If v is a leaf node, set v.Length = _e – v.Start + 1. In otherwords, if Length == int.MaxValue, update to Length to remaining string length + 1.</td>
+  </tr>
+  <tr>
+    <td>BuildSuffixTree</td>
+    <td>SuffixTree</td>
+    <td>BuildSuffixTree(string str)</td>
     <td></td>
   </tr>
 </table>
