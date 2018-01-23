@@ -8,13 +8,21 @@ Test string: banana
 
 ## 2.1	Conceptual
 ![](figures/schmidda-ukkonen-suffixtree-figure1.png)
+
+_Figure 1_
 ## 2.2	Implementation
 The schimidda implementation of the Ukkonen suffix tree constructs the tree in the style of a general tree with left child/right sibling.
 
 http://www2.cs.uregina.ca/~beattieb/CS340/notes/09%20-%20Non-Binary%20Trees.pdf
 
 ### 2.2.1	Implementation without suffix links
+![](figures/schmidda-ukkonen-suffixtree-figure2.png)
+
+_Figure 2_
 ### 2.2.2	Implementation with suffix links
+![](figures/schmidda-ukkonen-suffixtree-figure3.png)
+
+_Figure 3_
 # 3	Implementation details
 ## 3.1	Implementation description
 The schmidda implementation of the Ukkonen suffix tree algorithm uses the following state variables while building the suffix tree:
@@ -63,7 +71,9 @@ Test string: banana
 [R]-b*
 ```
 ### 4.1.2	Phase 0 diagram
+![](figures/schmidda-ukkonen-suffixtree-figure4.png)
 
+_Figure 4_
 ## 4.2	Phase 1
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
@@ -73,6 +83,9 @@ Test string: banana
 | _e           | 1               | |
 
 ### 4.2.1	Phase 1, extension 1, iteration 2
+![](figures/schmidda-ukkonen-suffixtree-figure5.png)
+
+_Figure 5_
 #### 4.2.1.1	Phase 1, extension 1, iteration 2 output
 ```
 [R]-ba*
@@ -95,6 +108,9 @@ Test string: banana
 -n*
 ```
 #### 4.3.1.2	Phase 2, extension 2, iteration 2 diagram
+![](figures/schmidda-ukkonen-suffixtree-figure6.png)
+
+_Figure 6_
 ## 4.4	Phase 3
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
@@ -111,6 +127,9 @@ Test string: banana
 -na*
 ```
 #### 4.4.1.2	Phase 3, extension 2, iteration 2 diagram
+![](figures/schmidda-ukkonen-suffixtree-figure7.png)
+
+_Figure 7_
 ## 4.5	Phase 4
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
@@ -127,6 +146,9 @@ Test string: banana
 -nan*
 ```
 #### 4.5.1.2	Phase 4, extension 3, iteration 1 diagram
+![](figures/schmidda-ukkonen-suffixtree-figure8.png)
+
+_Figure 8_
 ## 4.6	Phase 5
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
@@ -143,6 +165,9 @@ Test string: banana
 -nana*
 ```
 #### 4.6.1.2	Phase 5, extension 3, iteration 1 diagram
+![](figures/schmidda-ukkonen-suffixtree-figure9.png)
+
+_Figure 9_
 ## 4.7	Phase 6
 | Variable     | Value           | Comments     |
 | :----------- | :-------------- | :----------- |
@@ -152,8 +177,17 @@ Test string: banana
 | _e           | 6               | |
 
 ### 4.7.1	Phase 6, extension 3, iteration 1
+![](figures/schmidda-ukkonen-suffixtree-figure10.png)
+
+_Figure 10_
 ### 4.7.2	Phase 6, extension 4, iteration 2
+![](figures/schmidda-ukkonen-suffixtree-figure11.png)
+
+_Figure 11_
 ### 4.7.3	Phase 6, extension 5, iteration 3
+![](figures/schmidda-ukkonen-suffixtree-figure12.png)
+
+_Figure 12_
 ### 4.7.4	Phase 6, extension 6, iteration 4
 #### 4.7.4.1	Phase 6, extension 6, iteration 4 output
 ```
@@ -166,6 +200,9 @@ Test string: banana
 -$
 ```
 #### 4.7.4.2	Phase 6, extension 6, iteration 4 diagram
+![](figures/schmidda-ukkonen-suffixtree-figure13.png)
+
+_Figure 13_
 ## 4.8	Final, post set_e
 ### 4.8.1	Final, post set_e output
 ```
@@ -178,4 +215,7 @@ Test string: banana
 -$
 ```
 ### 4.8.2	Final, post set_e diagram
+![](figures/schmidda-ukkonen-suffixtree-figure14.png)
+
+_Figure 14_
 
