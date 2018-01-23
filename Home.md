@@ -1,5 +1,5 @@
 # 1	Suffix tree overview
-This implementation of the Ukkonen suffix tree is a direct port of the schmidda Ukkonen suffix tree implantation in C.
+This implementation of the Ukkonen suffix tree is a direct port of the schmidda Ukkonen suffix tree implementation in C.
 * http://programmerspatch.blogspot.com/2013/02/ukkonens-suffix-tree-algorithm.html
 * https://github.com/schmidda/ukkonen-suffixtree
 
