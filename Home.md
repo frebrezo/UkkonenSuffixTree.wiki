@@ -58,8 +58,9 @@ Test string: banana
 | _e           | 0               | |
 
 ### 4.1.1	Phase 0 output
+```
 [R]-b*
-
+```
 ### 4.1.2	Phase 0 diagram
 
 ## 4.2	Phase 1
@@ -72,9 +73,10 @@ Test string: banana
 
 ### 4.2.1	Phase 1, extension 1, iteration 2
 #### 4.2.1.1	Phase 1, extension 1, iteration 2 output
+```
 [R]-ba*
 -a*
-
+```
 #### 4.2.1.2	Phase 1, extension 1, iteration 2 diagram
 ## 4.3	Phase 2
 | Variable     | Value           | Comments     |
@@ -86,9 +88,11 @@ Test string: banana
 
 ### 4.3.1	Phase 2, extension 2, iteration 2
 #### 4.3.1.1	Phase 2, extension 2, iteration 2 output
+```
 [R]-ban*
 -an*
 -n*
+```
 #### 4.3.1.2	Phase 2, extension 2, iteration 2 diagram
 ## 4.4	Phase 3
 | Variable     | Value           | Comments     |
@@ -100,9 +104,11 @@ Test string: banana
 
 ### 4.4.1	Phase 3, extension 2, iteration 2
 #### 4.4.1.1	Phase 3, extension 2, iteration 2 output
+```
 [R]-bana*
 -ana*
 -na*
+```
 #### 4.4.1.2	Phase 3, extension 2, iteration 2 diagram
 ## 4.5	Phase 4
 | Variable     | Value           | Comments     |
@@ -114,9 +120,11 @@ Test string: banana
 
 ### 4.5.1	Phase 4, extension 3, iteration 1
 ##### 4.5.1.1	Phase 4, extension 3, iteration 1 output
+```
 [R]-banan*
 -anan*
 -nan*
+```
 #### 4.5.1.2	Phase 4, extension 3, iteration 1 diagram
 ## 4.6	Phase 5
 | Variable     | Value           | Comments     |
@@ -128,9 +136,11 @@ Test string: banana
 
 ### 4.6.1	Phase 5, extension 3, iteration 1
 #### 4.6.1.1	Phase 5, extension 3, iteration 1 output
+```
 [R]-banana*
 -anana*
 -nana*
+```
 #### 4.6.1.2	Phase 5, extension 3, iteration 1 diagram
 ## 4.7	Phase 6
 | Variable     | Value           | Comments     |
@@ -145,6 +155,7 @@ Test string: banana
 ### 4.7.3	Phase 6, extension 5, iteration 3
 ### 4.7.4	Phase 6, extension 6, iteration 4
 #### 4.7.4.1	Phase 6, extension 6, iteration 4 output
+```
 [R]-banana$
 -a-na-na$
 -$
@@ -152,9 +163,11 @@ Test string: banana
 -na-na$
 -$
 -$
+```
 #### 4.7.4.2	Phase 6, extension 6, iteration 4 diagram
 ## 4.8	Final, post set_e
 ### 4.8.1	Final, post set_e output
+```
 [R]-banana$
 -a-na-na$
 -$
@@ -162,5 +175,6 @@ Test string: banana
 -na-na$
 -$
 -$
+```
 ### 4.8.2	Final, post set_e diagram
 
