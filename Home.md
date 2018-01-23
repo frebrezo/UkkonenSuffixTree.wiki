@@ -9,6 +9,7 @@ Test string: banana
 ## 2.1	Conceptual
 ## 2.2	Implementation
 The schimidda implementation of the Ukkonen suffix tree constructs the tree in the style of a general tree with left child/right sibling.
+
 http://www2.cs.uregina.ca/~beattieb/CS340/notes/09%20-%20Non-Binary%20Trees.pdf
 
 ### 2.2.1	Implementation without suffix links
