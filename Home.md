@@ -249,12 +249,6 @@ For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion
     <td></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
     <td>GenerateLabel</td>
     <td>string</td>
     <td>GenerateLabel(SuffixTreeNode v, int e)</td>
