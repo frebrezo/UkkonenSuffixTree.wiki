@@ -49,11 +49,209 @@ The schmidda implementation uses a left child, right sibling general tree struct
 For the C# port, I’ve left the ChildNodeTable in place, however, in my opinion the implementation should be simplified by always using a Dictionary and using the left child/right sibling linked list.
 
 ## 3.2	Node<T>
+<table>
+  <tr>
+    <td>Class name</td>
+    <td>Node&lt;T&gt;</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Parent class name</td>
+    <td></td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="4">Methods</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Return type</td>
+    <td>Signature</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Value</td>
+    <td>T</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 ## 3.3	SuffixTreeNode
+<table>
+  <tr>
+    <td>Class name</td>
+    <td>SuffixTreeNode</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Parent class name</td>
+    <td>Node&lt;string&gt;</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="4">Methods</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Return type</td>
+    <td>Signature</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 ## 3.4	SuffixTree
+<table>
+  <tr>
+    <td>Class name</td>
+    <td>SuffixTree</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Parent class name</td>
+    <td>Node&lt;string&gt;</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="4">Methods</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Return type</td>
+    <td>Signature</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>RootNode</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>PrintTree</td>
+    <td>void</td>
+    <td>PrintTree()</td>
+    <td></td>
+  </tr>
+</table>
+
 ## 3.5	SuffixTreeNodePosition
+<table>
+  <tr>
+    <td>Class name</td>
+    <td>SuffixTreeNodePosition</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Parent class name</td>
+    <td></td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="4">Methods</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Return type</td>
+    <td>Signature</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>RootNode</td>
+    <td>SuffixTreeNode</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>AtEdgeEnd</td>
+    <td>bool</td>
+    <td>AtEdgeEnd(int e)</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Continues</td>
+    <td>bool</td>
+    <td>Continues(char c, int e)</td>
+    <td></td>
+  </tr>
+</table>
+
 ## 3.6	SuffixTreePath
+<table>
+  <tr>
+    <td>Class name</td>
+    <td>SuffixTreePath</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Parent class name</td>
+    <td></td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="4">Methods</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Return type</td>
+    <td>Signature</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td>Start</td>
+    <td>int</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Location</td>
+    <td>int</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Prepend</td>
+    <td>void</td>
+    <td>Prepend(int len)</td>
+    <td></td>
+  </tr>
+</table>
+
 ## 3.7	SuffixTreeBuilder
+<table>
+  <tr>
+    <td>Class name</td>
+    <td>SuffixTreeBuilder</td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td>Parent class name</td>
+    <td></td>
+    <td colspan="2"></td>
+  </tr>
+  <tr>
+    <td colspan="4">Methods</td>
+  </tr>
+  <tr>
+    <td>Name</td>
+    <td>Return type</td>
+    <td>Signature</td>
+    <td>Description</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 # 4	Phases
 Test string: banana
 
